@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Info Service</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+        <span class="theme-icon">🌙</span>
+    </button>
+
+    <div class="container">
+        <header>
+            <h1>Book Info Service</h1>
+            <p class="subtitle">Browse books from the Simple Books API</p>
+        </header>
+
+        <section class="actions">
+            <button id="btn-all" class="btn btn-primary">View All Books</button>
+            <div class="lookup">
+                <input type="number" id="book-id" min="1" placeholder="Book ID" />
+                <button id="btn-one" class="btn btn-secondary">View Book</button>
+            </div>
+            <button id="btn-clear" class="btn btn-ghost">Clear</button>
+        </section>
+
+        <section id="status" class="status hidden"></section>
+
+        <section id="results" class="results"></section>
+
+        <footer>
+            <p>Powered by Flask · simple-books-api.click</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
